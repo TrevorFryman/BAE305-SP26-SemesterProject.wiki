@@ -1,3 +1,4 @@
+```cpp
 #include <Servo.h>
 
 Servo myservo;  // Create servo object
@@ -14,3 +15,7 @@ void loop() {
   myservo.write(val);                  // Move servo to that exact angle
   delay(15);                           // Wait for the motor to get there
 }
+
+```
+
+
