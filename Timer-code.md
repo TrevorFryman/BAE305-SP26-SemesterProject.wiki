@@ -27,7 +27,7 @@ void triggerRelay() {
 
 
 
-button makes timer count down. led is on when timer is running
+Below: button makes timer count down. led is on when timer is running
 ```cpp
 const int triggerPin = 8;
 const int buttonPin = 2;
