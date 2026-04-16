@@ -1,4 +1,4 @@
-''' cpp
+```cpp
 #include <Servo.h>
 
 // 1. PIN DEFINITIONS
@@ -125,5 +125,4 @@ void shutdownSequence() {
   digitalWrite(warningLed, LOW); // Turn off the warning light
   lastPanDetectedTime = millis(); // Reset the safety clock for a fresh start
 }
-
-'''
+```
